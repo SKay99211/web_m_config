@@ -116,7 +116,7 @@
     {
       "gameID": 324,
       "prefabName": "data/prefabs/ico_c5-bacarat",
-      "isEnable": true,
+      "isEnable": false,
       "type": 1,
       "typeGame": 1,
       "position": 0
