@@ -124,7 +124,7 @@
     {
       "gameID": 328,
       "prefabName": "data/prefabs/ico_c5-longbao",
-      "isEnable": false,
+      "isEnable": true,
       "type": 1,
       "typeGame": 1,
       "position": 0
