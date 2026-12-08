@@ -327,6 +327,14 @@
       "position": 4
     },
     {
+      "gameID": 0,
+      "prefabName": "data/prefabs/ico_blackjack",
+      "position": 4,
+      "type": 2,
+      "isEnable": true,
+      "typeGame": 4
+    },
+    {
       "gameID": 303,
       "prefabName": "data/prefabs/ico_ldnhanh",
       "isEnable": true,
