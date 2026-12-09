@@ -50,16 +50,16 @@
       "position": 0
     },
     {
-      "gameID": 100,
-      "prefabName": "data/prefabs/ico_taixiu",
+      "gameID": 101,
+      "prefabName": "data/prefabs/ico_taixiuconnect",
       "isEnable": true,
       "type": 1,
       "typeGame": 2,
       "position": 0
     },
     {
-      "gameID": 101,
-      "prefabName": "data/prefabs/ico_taixiuconnect",
+      "gameID": 100,
+      "prefabName": "data/prefabs/ico_taixiu",
       "isEnable": true,
       "type": 1,
       "typeGame": 2,
