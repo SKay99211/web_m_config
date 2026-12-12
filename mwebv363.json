@@ -82,6 +82,14 @@
       "position": 0
     },
     {
+      "gameID": 327,
+      "prefabName": "data/prefabs/ico_c5-taixiujackpot",
+      "position": 0,
+      "type": 1,
+      "isEnable": true,
+      "typeGame": 1
+    },
+    {
       "gameID": 320,
       "prefabName": "data/prefabs/ico_c5-rongho",
       "isEnable": true,
